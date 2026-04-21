@@ -1,0 +1,81 @@
+/* ===== ESTILOS BASE (body y header) ===== */
+body {
+    background: url(https://img.freepik.com/free-vector/paper-style-white-monochrome-background_23-2149009214.jpg?semt=ais_hybrid&w=740&q=80);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ===== BARRA DE NAVEGACIÓN ===== */
+.menu {
+    list-style: none; /* Quita formato de lista */
+    margin: 0;
+    padding: 0;
+    background-color: #333;
+    display: flex; /* Convierte en barra horizontal */
+    justify-content: center;
+}
+
+/* Convertir elementos en botones */
+.menu li a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+/* Hover (comportamiento del mouse) */
+.menu li a:hover {
+    background-color: #555;
+}
+
+/* Focus */
+.menu li a:focus {
+    outline: 2px solid yellow;
+}
+
+/* Elemento activo */
+.menu li a.activo {
+    background-color: #007BFF;
+}
+
+/* Primer elemento */
+.menu li:first-child a {
+    background-color: #28a745;
+}
+
+/* Último elemento */
+.menu li:last-child a {
+    background-color: #dc3545;
+}
+
+/* ===== PSEUDOELEMENTOS ===== */
+
+/* Estrella antes */
+.menu li a::before {
+    content: "★ ";
+    color: gold;
+}
+
+/* Check después */
+.menu li a::after {
+    content: " ✔";
+    color: lightgreen;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
